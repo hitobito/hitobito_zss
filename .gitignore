@@ -27,6 +27,7 @@ coverage
 .tool-versions
 .pry_history
 .envrc
+.ruby-version
 
 db/schema.rb
 db/schema.rb.diff
