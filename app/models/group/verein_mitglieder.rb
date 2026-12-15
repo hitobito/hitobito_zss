@@ -8,7 +8,7 @@
 class Group::VereinMitglieder < ::Group
   ### ROLES
 
-  class Mitglied < ::Role
+  class Einzelmitglied < ::Role
   end
 
   class Ehrenmitglied < ::Role
@@ -17,8 +17,8 @@ class Group::VereinMitglieder < ::Group
   class Passivmitglied < ::Role
   end
 
-  class Inaktiv < ::Role
+  class Freimitglied < ::Role
   end
 
-  roles Mitglied, Ehrenmitglied, Passivmitglied, Inaktiv
+  roles Einzelmitglied, Ehrenmitglied, Passivmitglied, Freimitglied
 end
