@@ -6,5 +6,5 @@
 #  https://github.com/hitobito/hitobito_zss.
 
 module HitobitoZss
-  VERSION = "2.11.15"
+  VERSION = "2.11.26"
 end
